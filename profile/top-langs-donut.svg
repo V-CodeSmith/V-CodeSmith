@@ -134,21 +134,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 68.58%
+        Vue 68.55%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 11.08%
+        JavaScript 11.13%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 10.71%
+        TypeScript 10.70%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
@@ -194,8 +194,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="68.59"
-          d="M 64.53414035686518 138.87726800181665 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
+          size="68.55"
+          d="M 64.5901262763728 139.00822104610057 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#41b883"
           fill="none"
           stroke-width="12">
@@ -205,8 +205,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="11.08"
-          d="M 62.42199329470493 100.27683683593636 A 56.66666666666667 56.66666666666667 0 0 0 64.53414035686518 138.87726800181665"
+          size="11.13"
+          d="M 62.432302035294306 100.2427571399292 A 56.66666666666667 56.66666666666667 0 0 0 64.5901262763728 139.00822104610057"
           stroke="#f1e05a"
           fill="none"
           stroke-width="12">
@@ -216,8 +216,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="10.71"
-          d="M 84.46280832271538 70.04025120425062 A 56.66666666666667 56.66666666666667 0 0 0 62.42199329470493 100.27683683593636"
+          size="10.7"
+          d="M 84.46280832271538 70.04025120425062 A 56.66666666666667 56.66666666666667 0 0 0 62.432302035294306 100.2427571399292"
           stroke="#3178c6"
           fill="none"
           stroke-width="12">
