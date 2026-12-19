@@ -134,21 +134,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 68.48%
+        Vue 68.47%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 11.26%
+        JavaScript 11.27%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 10.66%
+        TypeScript 10.65%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
@@ -205,8 +205,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="11.26"
-          d="M 62.4946039640317 100.03841559648805 A 56.66666666666667 56.66666666666667 0 0 0 64.68889294246 139.23704880313662"
+          size="11.27"
+          d="M 62.5050624947613 100.00438157016943 A 56.66666666666667 56.66666666666667 0 0 0 64.68889294246 139.23704880313662"
           stroke="#f1e05a"
           fill="none"
           stroke-width="12">
@@ -216,8 +216,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="10.66"
-          d="M 84.5214262161505 69.9998194677224 A 56.66666666666667 56.66666666666667 0 0 0 62.4946039640317 100.03841559648805"
+          size="10.65"
+          d="M 84.5214262161505 69.9998194677224 A 56.66666666666667 56.66666666666667 0 0 0 62.5050624947613 100.00438157016943"
           stroke="#3178c6"
           fill="none"
           stroke-width="12">
