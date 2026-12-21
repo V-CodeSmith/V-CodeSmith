@@ -148,7 +148,7 @@
           data-testid="lang-progress"
           x="171.14"
           y="0"
-          width="28.18"
+          width="28.19"
           height="8"
           fill="#f1e05a"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="199.32"
+          x="199.32999999999998"
           y="0"
-          width="26.63"
+          width="26.62"
           height="8"
           fill="#3178c6"
         />
@@ -246,7 +246,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 11.27%
+        JavaScript 11.28%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
